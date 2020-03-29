@@ -9,3 +9,6 @@ Installing Django with pip
 --------------------------
 $ pip install Django
 $ pip install Django==<version>
+
+>>> import django
+>>> django.get_version()
