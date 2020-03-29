@@ -3,7 +3,7 @@ Welcome to the Django_Project wiki!
 $ pip install virtualenv
 $ virtualenv my_env
 $ source my_env/bin/activate
-$ 
+$ deactivate
 
 Installing Django with pip
 --------------------------
@@ -12,3 +12,7 @@ $ pip install Django==<version>
 
 >>> import django
 >>> django.get_version()
+
+Creating your first project
+----------------------------
+$ django-admin startproject mysite
