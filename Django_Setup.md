@@ -17,6 +17,7 @@ Creating your first project
 ----------------------------
 $ django-admin startproject mysite
 
+project structure
 mysite/  
      manage.py  
      mysite/   
@@ -24,5 +25,6 @@ mysite/
         settings.py
         urls.py
         wsgi.py
-
+$ cd mysite
+$ python manage.py migrate
 
