@@ -16,3 +16,13 @@ $ pip install Django==<version>
 Creating your first project
 ----------------------------
 $ django-admin startproject mysite
+
+mysite/  
+     manage.py  
+     mysite/   
+        __init__.py   
+        settings.py
+        urls.py
+        wsgi.py
+
+
