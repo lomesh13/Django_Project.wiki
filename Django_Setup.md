@@ -28,3 +28,5 @@ mysite/
 $ cd mysite
 $ python manage.py migrate
 
+Start the development server by typing the following command from your project's root folder:
+$ python manage.py runserver
